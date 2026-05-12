@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(mvn compile *)",
+      "Bash(./mvnw compile *)",
+      "Bash(where java *)",
+      "Read(//c/Program Files/**)",
+      "Read(//d//**)",
+      "Bash(reg query *)",
+      "Bash(mysql *)"
+    ]
+  }
+}
